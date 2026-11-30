@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="LabelLens aide à comprendre les étiquettes cosmétiques et textiles, en langage clair.">
+  <title>LabelLens — Comprendre ce qu’on porte et ce qu’on applique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="backend.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="LabelLens, accueil"><span class="brand-icon">L<span>·</span></span>label<span class="brand-light">lens</span></a>
+    <nav aria-label="Navigation principale"><a href="#fonctionnement">Comment ça marche</a><a href="#mission">Notre approche</a><a href="#sources">Sources</a></nav>
+    <a class="nav-cta" href="#analyser">Essayer la démo <span>↗</span></a>
+  </header>
+
+  <main id="accueil">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="sparkle">✳</span> VOTRE NOUVEAU REGARD SUR LES ÉTIQUETTES</div>
+        <h1>Comprendre.<br><span>Choisir en confiance.</span></h1>
+        <p class="hero-lede">Cosmétique ou textile, les étiquettes ont beaucoup à dire. LabelLens les traduit en informations claires, pour des choix qui vous ressemblent.</p>
+        <a class="primary-button" href="#analyser">Analyser une étiquette <span>→</span></a>
+        <div class="hero-note"><span class="avatars">✳　◉　✿</span><span>Moins de jargon. Plus de clarté.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration d’une étiquette analysée par LabelLens">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-tag"><div class="tag-hole"></div><span class="tag-brand">PURE<br>BOTANICALS</span><span class="tag-line"></span><span class="tag-small">INGREDIENTS</span><span class="tag-ingredients">Aqua, Glycerin,<br>Niacinamide…</span><span class="tag-leaf">✳</span></div>
+        <div class="lens-card"><div class="lens-icon">⌕</div><div><b>Étiquette repérée</b><small>Lecture en un clin d’œil</small></div><span class="check">✓</span></div>
+        <span class="art-caption">La transparence, à portée de main.</span>
+      </div>
+    </section>
+
+    <section class="trust-strip" id="mission"><div><span class="strip-icon">✳</span><b>Beauté</b><small>Ingrédients décryptés</small></div><div><span class="strip-icon">⌁</span><b>Mode</b><small>Matières éclaircies</small></div><div><span class="strip-icon">◎</span><b>En toute clarté</b><small>Des explications accessibles</small></div><div><span class="strip-icon">↗</span><b>Sources fiables</b><small>Un contexte, pas des promesses</small></div></section>
+
+    <section class="analyzer-section" id="analyser">
+      <div class="section-heading"><div class="eyebrow">À VOUS DE JOUER</div><h2>Une étiquette. <span>Un peu plus de clarté.</span></h2><p>Testez le parcours de démonstration LabelLens.</p></div>
+      <div class="analyzer-card">
+        <div class="analyzer-form">
+          <div class="step-label"><span>01</span> TYPE DE PRODUIT</div>
+          <div class="type-toggle" role="group" aria-label="Type de produit"><button class="type-option selected" data-type="cosmétique"><span>✳</span> Cosmétique</button><button class="type-option" data-type="textile"><span>⌁</span> Textile</button></div>
+          <div class="step-label upload-label"><span>02</span> PHOTO DE L’ÉTIQUETTE</div>
+          <label class="dropzone" id="dropzone" for="file-input"><input id="file-input" type="file" accept="image/*" hidden><span class="upload-icon">↑</span><b>Glissez votre photo ici</b><small>ou <u>parcourez vos fichiers</u></small><small class="file-hint">JPG, PNG · Jusqu’à 10 Mo</small></label>
+          <div class="manual-entry"><label for="label-text">OU SAISIR LA COMPOSITION</label><textarea id="label-text" rows="2" placeholder="Ex. Aqua, Glycerin ou coton, polyester"></textarea></div>
+          <button class="primary-button analyze-button" id="analyze-button">Rechercher dans la base <span>→</span></button>
+          <div class="barcode-entry"><label for="barcode">COSMÉTIQUE · RECHERCHE PAR CODE-BARRES</label><div><input id="barcode" inputmode="numeric" placeholder="Ex. 376…"><button id="barcode-button" type="button">Chercher</button></div></div>
+          <p class="privacy-note">⌑ &nbsp;Votre photo reste dans cette démo.</p>
+        </div>
+        <div class="result-panel" id="result-panel">
+          <div class="result-top"><span class="result-label">VOTRE ANALYSE</span><span class="demo-pill">DÉMO</span></div>
+          <div class="empty-state" id="empty-state"><div class="empty-illustration"><span>✳</span><i>⌕</i></div><b>Votre éclairage commence ici</b><p>Saisissez des ingrédients ou des fibres pour les retrouver dans la base LabelLens.</p></div>
+          <div class="preview-state hidden" id="preview-state"><img id="preview-image" alt="Aperçu de l’étiquette déposée"><div class="preview-name" id="preview-name"></div><div class="analyzing hidden" id="analyzing">Lecture de démonstration…</div><div class="analysis-copy hidden" id="analysis-copy"></div></div>
+          <div class="result-foot"><span>✳</span> Les explications sont conçues pour être simples et nuancées.</div>
+        </div>
+      </div>
+      <p class="demo-disclaimer">La recherche manuelle interroge le référentiel SQLite. La photo ne passe pas encore par l’OCR. Les fiches cosmétiques proviennent d’Open Beauty Facts ; le référentiel textile cite le règlement européen.</p>
+    </section>
+
+    <section class="how-section" id="fonctionnement"><div class="section-heading"><div class="eyebrow">SIMPLE COMME BONJOUR</div><h2>De l’étiquette à <span>l’essentiel.</span></h2></div><div class="steps"><article><span class="step-number">01</span><div class="step-art art-camera">▧</div><h3>On capture</h3><p>Prenez en photo l’étiquette d’un produit cosmétique ou textile.</p></article><article><span class="step-number">02</span><div class="step-art art-scan">⌕</div><h3>On décrypte</h3><p>Les informations clés sont repérées et replacées dans leur contexte.</p></article><article><span class="step-number">03</span><div class="step-art art-light">✳</div><h3>On y voit clair</h3><p>Une explication accessible, avec ses limites et ses sources.</p></article></div></section>
+
+    <section class="sources-section" id="sources"><div><div class="eyebrow">LA CONFIANCE SE CONSTRUIT</div><h2>Des réponses qui<br><span>ont leurs sources.</span></h2></div><div class="source-copy"><p>LabelLens a vocation à s’appuyer sur des références réglementaires et des organismes reconnus. Chaque explication devra rester compréhensible, vérifiable et honnête sur ce qu’elle ne sait pas.</p><div class="source-chips"><span>Références réglementaires</span><span>Organismes reconnus</span><span>Langage clair</span></div></div></section>
+    <footer><a class="brand" href="#accueil"><span class="brand-icon">L<span>·</span></span>label<span class="brand-light">lens</span></a><span>Des étiquettes plus claires, des choix plus éclairés.</span><span>Un projet en construction · 2026</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

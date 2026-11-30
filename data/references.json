@@ -1,0 +1,21 @@
+{
+  "cosmetic": [
+    {"name":"Aqua","aliases":["water","eau"],"description":"Nom INCI de l’eau, fréquemment utilisée comme solvant ou base de formule.","source_name":"Commission européenne — CosIng","source_url":"https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en"},
+    {"name":"Glycerin","aliases":["glycerine","glycérine"],"description":"Humectant : aide à retenir l’eau dans la couche superficielle de la peau.","source_name":"Commission européenne — CosIng","source_url":"https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en"},
+    {"name":"Niacinamide","aliases":["nicotinamide"],"description":"Forme de vitamine B3 utilisée dans des produits de soin. Son effet dépend de la formule et de son usage.","source_name":"Commission européenne — CosIng","source_url":"https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en"},
+    {"name":"Parfum","aliases":["fragrance","aroma"],"description":"Terme d’étiquetage pouvant désigner un mélange parfumant. La liste INCI seule ne révèle pas nécessairement tous ses composants.","source_name":"Règlement (CE) 1223/2009, art. 19","source_url":"https://eur-lex.europa.eu/eli/reg/2009/1223/oj"},
+    {"name":"Sodium Hyaluronate","aliases":["hyaluronate de sodium"],"description":"Sel de l’acide hyaluronique, utilisé notamment comme agent conditionneur ou humectant.","source_name":"Commission européenne — CosIng","source_url":"https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en"},
+    {"name":"Tocopherol","aliases":["vitamin e","vitamine e"],"description":"Forme de vitamine E utilisée dans les formulations cosmétiques, notamment comme antioxydant.","source_name":"Commission européenne — CosIng","source_url":"https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en"},
+    {"name":"Citric Acid","aliases":["acide citrique"],"description":"Acide citrique, souvent employé pour ajuster le pH d’une formule.","source_name":"Commission européenne — CosIng","source_url":"https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en"}
+  ],
+  "textile": [
+    {"name":"cotton","aliases":["coton"],"description":"Fibre naturelle végétale issue des graines du cotonnier. Nom textile reconnu par l’annexe I.","source_name":"Règlement (UE) 1007/2011, annexe I","source_url":"https://eur-lex.europa.eu/eli/reg/2011/1007/oj"},
+    {"name":"polyester","aliases":["polyester"],"description":"Nom générique d’une famille de fibres synthétiques. Nom textile reconnu par l’annexe I.","source_name":"Règlement (UE) 1007/2011, annexe I","source_url":"https://eur-lex.europa.eu/eli/reg/2011/1007/oj"},
+    {"name":"wool","aliases":["laine"],"description":"Fibre provenant de la toison du mouton ou de l’agneau. Nom textile reconnu par l’annexe I.","source_name":"Règlement (UE) 1007/2011, annexe I","source_url":"https://eur-lex.europa.eu/eli/reg/2011/1007/oj"},
+    {"name":"linen","aliases":["flax","lin","lin naturel"],"description":"Fibre végétale libérienne de lin. Le règlement emploie « flax (or linen) ».","source_name":"Règlement (UE) 1007/2011, annexe I","source_url":"https://eur-lex.europa.eu/eli/reg/2011/1007/oj"},
+    {"name":"silk","aliases":["soie"],"description":"Fibre obtenue exclusivement à partir d’insectes sécrétant de la soie, selon l’annexe I.","source_name":"Règlement (UE) 1007/2011, annexe I","source_url":"https://eur-lex.europa.eu/eli/reg/2011/1007/oj"},
+    {"name":"viscose","aliases":["rayonne"],"description":"Fibre textile de cellulose régénérée. Nom textile reconnu par l’annexe I.","source_name":"Règlement (UE) 1007/2011, annexe I","source_url":"https://eur-lex.europa.eu/eli/reg/2011/1007/oj"},
+    {"name":"elastane","aliases":["élasthanne","spandex"],"description":"Fibre élastomère définie à l’annexe I du règlement textile européen.","source_name":"Règlement (UE) 1007/2011, annexe I","source_url":"https://eur-lex.europa.eu/eli/reg/2011/1007/oj"},
+    {"name":"nylon","aliases":["polyamide","polyamide 6","polyamide 6.6"],"description":"Le règlement utilise le nom générique « polyamide » pour cette famille de fibres.","source_name":"Règlement (UE) 1007/2011, annexe I","source_url":"https://eur-lex.europa.eu/eli/reg/2011/1007/oj"}
+  ]
+}
