@@ -23,23 +23,3 @@ python app.py
 
 Ouvrir ensuite http://127.0.0.1:8000. La base SQLite est créée et actualisée au premier lancement.
 
-## Sources de données
-
-- **Cosmétiques (produits)** : [Open Beauty Facts](https://world.openbeautyfacts.org/), consulté par code-barres via son [API produit](https://openbeautyfacts.github.io/openfoodfacts-server/api/). Les fiches sont contributives et leur complétude varie.
-- **Cosmétiques (noms et contexte)** : [CosIng, Commission européenne](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en). La Commission précise que CosIng est informatif et sans valeur juridique ; la présence d’un ingrédient dans l’inventaire ne signifie pas qu’il est autorisé.
-- **Textiles** : [Règlement (UE) n° 1007/2011, annexe I](https://eur-lex.europa.eu/eli/reg/2011/1007/oj), qui fixe les dénominations des fibres textiles en UE.
-
-Le référentiel local `data/references.json` est volontairement réduit et pédagogique. Les descriptions sont des résumés simplifiés et ne remplacent pas les textes sources.
-
-## API locale
-
-- `POST /api/search` avec `{"category":"cosmétique","text":"Aqua, Glycerin"}` : cherche dans le référentiel SQLite.
-- `GET /api/beauty/{code_barres}` : interroge Open Beauty Facts.
-
-## Arborescence
-
-- `app.py` : serveur local et routes JSON.
-- `database.py` : initialisation et interrogation SQLite.
-- `data/references.json` : petit référentiel sourcé de démarrage.
-- `data/labellens.sqlite3` : base SQLite utilisée par l’application.
-- `index.html`, `style.css`, `backend.css`, `script.js` : interface.
